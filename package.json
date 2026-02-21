@@ -1,0 +1,24 @@
+{
+  "name": "andreibot",
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trustmebrogarantee/andreibot.git"
+  },
+  "author": "oleg_shipitsyn <olegshipitsyn.work@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/trustmebrogarantee/andreibot/issues"
+  },
+  "homepage": "https://github.com/trustmebrogarantee/andreibot#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "telegraf": "^4.16.3"
+  }
+}
